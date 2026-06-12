@@ -15,6 +15,9 @@
 - [2026-06-04] New: http://168.107.56.106/clickaround/blog/2026-06-04-ytb-books.html
 
 
+- [2026-06-09] New: http://168.107.56.106/clickaround/blog/2026-06-09-ytb-books.html
+
+
 ## Latest posts
 
-- [2026-06-09] New: http://168.107.56.106/clickaround/blog/2026-06-09-ytb-books.html
+- [2026-06-12] New: http://168.107.56.106/clickaround/blog/2026-06-12-ytb-books.html
