@@ -1,23 +1,23 @@
-# ytb-books\n\nBook content automation — episode generation via Neo4j GraphRAG, LaTeX math rendering.\n\n**100% FREE & Open Source (MIT).** Part of [ClickAround Creator Pro](http://168.107.56.106/ffmpeg-toolkit/) — all 7 packs + Discord + monthly Q&A for ₩59,000 lifetime.\n\n## Install\n\n
+<a href="https://clickaround.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/clickaround/.github/main/repos/ytb-books-dark.png">
+    <img alt="Books. Book content generation." src="https://raw.githubusercontent.com/clickaround/.github/main/repos/ytb-books-light.png">
+  </picture>
+</a>
 
+# ytb-books
 
-- [2026-05-01] http://168.107.56.106/clickaround/blog/2026-05-01-ytb-books.html
+Book content automation — episode generation via Neo4j GraphRAG, LaTeX math rendering.
 
+**100% FREE & Open Source (MIT).** Part of [ClickAround Creator Pro](https://github.com/clickaround/marketplace#pro-bundle) — all 7 packs + Discord + monthly Q&A for ₩59,000 lifetime.
 
-- [2026-05-02] New: http://168.107.56.106/clickaround/blog/2026-05-02-ytb-books.html
+## Install
 
+```
+/plugin marketplace add https://github.com/clickaround/marketplace
+/plugin install ytb-books@clickaround
+```
 
-- [2026-05-04] New: http://168.107.56.106/clickaround/blog/2026-05-04-ytb-books.html
+## License
 
-- [2026-05-16] New: http://168.107.56.106/clickaround/blog/2026-05-16-ytb-books.html
-
-
-- [2026-06-04] New: http://168.107.56.106/clickaround/blog/2026-06-04-ytb-books.html
-
-
-- [2026-06-09] New: http://168.107.56.106/clickaround/blog/2026-06-09-ytb-books.html
-
-
-## Latest posts
-
-- [2026-06-12] New: http://168.107.56.106/clickaround/blog/2026-06-12-ytb-books.html
+MIT — clickaround8@gmail.com
